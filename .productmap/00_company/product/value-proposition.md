@@ -10,42 +10,39 @@ Connect what customers need (jobs, pains, gains) to what the product delivers (s
 
 ## Target Customer
 
-**Primary segment:** [Fill in — link to ICP if available: `../../01_strategy/segmentation/icp-b2b.md` or `icp-b2c.md`]
+**Draft status:** Unvalidated first-cut canvas. The product premise and customer assumptions below are not confirmed; the product and customer descriptions remain unspecified.
 
-**Persona / buyer:** [Fill in — who feels the pain and who pays]
+**Working segment:** Marketing agencies managing social content for multiple clients. Individual social media managers remain an alternative starting segment; priority is undecided.
 
-**Context / situation:** [Fill in — when and where this job arises]
+**Context / situation:** Getting client feedback and approval before publishing social content.
+
+**Current alternatives — hypothesis:** Email, chat, and shared documents; actual workflow needs validation.
+
+**Buyer and willingness to pay:** Unknown.
 
 ---
 
 ## Customer Profile
 
+All jobs, pain intensities, and gain priorities are working hypotheses.
+
 ### Customer Jobs
 
-_What the customer is trying to get done — functional, emotional, and social._
-
-- **Functional:** [Fill in]
-- **Functional:** [Fill in]
-- **Emotional:** [Fill in]
-- **Social:** [Fill in]
+- **Functional:** Get client feedback and approval before publishing content.
+- **Emotional:** Feel confident that the right content is approved.
+- **Social:** Maintain a professional, reliable relationship with clients.
 
 ### Pains
 
-_Obstacles, risks, and frustrations that block the job._
-
-- [Fill in: pain 1 — intensity: High / Medium / Low]
-- [Fill in: pain 2]
-- [Fill in: pain 3]
-- [Fill in: pain 4]
+- **High:** Feedback and revisions scattered across email and chat make approvals hard to track.
+- **High:** Slow approvals put publishing deadlines at risk.
+- **Medium:** Unclear sign-off creates uncertainty about which version to publish.
 
 ### Gains
 
-_Outcomes and benefits the customer wants._
-
-- [Fill in: gain 1 — importance: Must-have / Nice-to-have]
-- [Fill in: gain 2]
-- [Fill in: gain 3]
-- [Fill in: gain 4]
+- **Must-have:** Know which content is approved and ready to publish.
+- **Must-have:** Get approvals in time to meet the publishing schedule.
+- **Nice-to-have:** Spend less time chasing feedback.
 
 ---
 
@@ -53,43 +50,33 @@ _Outcomes and benefits the customer wants._
 
 ### Products & Services
 
-_What you offer that helps get the job done._
-
-- [Fill in: product / feature / service 1]
-- [Fill in: product / feature / service 2]
-- [Fill in: product / feature / service 3]
+**Unvalidated draft premise:** Custo, a social media content approval platform intended to reduce approval back-and-forth. Product identity, category, and specific capabilities require confirmation.
 
 ### Pain Relievers
 
-_How the offer removes or reduces specific pains above._
+Potential mechanisms, not confirmed capabilities or demonstrated results:
 
-- [Fill in: which pain → how you relieve it]
-- [Fill in]
-- [Fill in]
+- Scattered feedback → A shared approval workflow could make feedback easier to follow.
+- Slow approvals → A clearer review process could reduce follow-up cycles.
+- Unclear sign-off → Visible approval status could identify what is ready.
 
 ### Gain Creators
 
-_How the offer creates the gains the customer wants._
-
-- [Fill in: which gain → how you create it]
-- [Fill in]
-- [Fill in]
+- Publish with confidence → Clear sign-off could make approved content identifiable.
+- Meet deadlines and reduce chasing → A smoother review process could help teams get decisions sooner.
 
 ---
 
 ## Fit Assessment
 
-**Strong fit:**
+**Status:** Fit is unvalidated. The proposed links between customer needs and product mechanisms are hypotheses, not confirmed features or outcomes.
 
-- [Fill in: customer need ↔ offering — why the match is strong]
+**Priority validation gaps:**
 
-**Partial fit / gaps:**
-
-- [Fill in: where jobs, pains, or gains are under-served]
-
-**No fit / out of scope:**
-
-- [Fill in: what you deliberately do not address]
+- Confirm the product premise and what the product currently enables during approval.
+- Determine whether agency teams or individual social media managers are the priority segment.
+- Establish the current approval workflow and alternatives.
+- Validate pain intensity, gain priorities, and willingness to pay.
 
 ---
 
